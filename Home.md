@@ -16,12 +16,18 @@ DROP DATABASE agenda;
 
 ## CREATE TABLE
 
-Sintaxe: CREATE TABLE Persons (
+`Sintaxe:` CREATE TABLE Persons (
     PersonID int,
     LastName varchar(255),
     FirstName varchar(255),
     Address varchar(255),
     City varchar(255)
 `);
+`Exemplo:` CREATE TABLE contatos (
+    PersonID int,
+    Nome varchar(100),
+    número varchar(16),
+    email varchar(100)
+);
 
 
