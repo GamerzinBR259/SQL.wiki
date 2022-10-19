@@ -3,15 +3,15 @@
 ## CREATE DATABASE
 
 Sintaxe:
-CREATE DATABASE databasename;
+`CREATE DATABASE databasename;`
 
 Exemplo:
-CREATE DATABASE agenda;
+`CREATE DATABASE agenda;`
 
 ## DROP DATABASE
 
 Sintaxe:
-DROP DATABASE databasename;
+`DROP DATABASE databasename;`
 
 Exemplo:
 `DROP DATABASE agenda;`
