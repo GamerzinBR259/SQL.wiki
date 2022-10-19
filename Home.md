@@ -2,32 +2,43 @@
 
 ## CREATE DATABASE
 
-`Sintaxe:`
+* `Sintaxe:`
 CREATE DATABASE databasename;
-`Exemplo:`
+* `Exemplo:`
 CREATE DATABASE agenda;
 
 ## DROP DATABASE
 
-`Sintaxe:`
+* `Sintaxe:`
 DROP DATABASE databasename;
-`Exemplo:`
+* `Exemplo:`
 DROP DATABASE agenda;
 
 ## CREATE TABLE
 
-`Sintaxe:` CREATE TABLE Persons (
+* `Sintaxe:` CREATE TABLE Persons (
     PersonID int,
     LastName varchar(255),
     FirstName varchar(255),
     Address varchar(255),
     City varchar(255)
 );
-`Exemplo:` CREATE TABLE contatos (
+
+* `Exemplo:` CREATE TABLE contatos (
     PersonID int,
     Nome varchar(100),
     número varchar(16),
     email varchar(100)
 );
 
+## DROP TABLE
+
+* `Sintaxe:` DROP TABLE table_name;
+* `Exemplo:` DROP TABLE contatos;
+
+## INSERT INTO
+* `Sintaxe:` INSERT INTO Customers (CustomerName, City, Country)
+VALUES ('Cardinal', 'Stavanger', 'Norway');
+* `Exemplo:` INSERT INTO contatos (nome, telefone, email)
+VALUES ('Gerson Com Gê', '11 94594-5478', 'Gersondelas@gmail.com');
 
