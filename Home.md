@@ -14,6 +14,6 @@ Sintaxe:
 DROP DATABASE databasename;
 
 Exemplo:
-DROP DATABASE agenda;
+`DROP DATABASE agenda;`
 
 
