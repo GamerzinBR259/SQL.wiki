@@ -2,17 +2,17 @@
 
 ## CREATE DATABASE
 
-Sintaxe:
-`CREATE DATABASE databasename;`
-Exemplo:
-`CREATE DATABASE agenda;`
+`Sintaxe:`
+CREATE DATABASE databasename;
+`Exemplo:`
+CREATE DATABASE agenda;
 
 ## DROP DATABASE
 
 Sintaxe:
-`DROP DATABASE databasename;`
+DROP DATABASE databasename;
 Exemplo:
-`DROP DATABASE agenda;`
+DROP DATABASE agenda;
 
 ## CREATE TABLE
 
