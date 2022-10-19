@@ -40,5 +40,5 @@ DROP DATABASE agenda;
 * `Sintaxe:` INSERT INTO Customers (CustomerName, City, Country)
 VALUES ('Cardinal', 'Stavanger', 'Norway');
 * `Exemplo:` INSERT INTO contatos (nome, telefone, email)
-VALUES ('Gerson Com Gê', '11 94594-5478', 'Gersondelas@gmail.com');
+VALUES ('Gerson Com Gê', '11 94594-5478', 'Gersondelas@gmail');
 
