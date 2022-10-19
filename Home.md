@@ -1,8 +1,11 @@
 # Comandos Básicos SQL
 
-## Sintaxe:
+## CREATE DATABASE
 
+Sintaxe:
 CREATE DATABASE databasename;
 
-## Exemplo:
+Exemplo:
+CREATE DATABASE agenda;
+
 
