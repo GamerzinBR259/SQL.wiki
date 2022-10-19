@@ -9,9 +9,9 @@ CREATE DATABASE agenda;
 
 ## DROP DATABASE
 
-Sintaxe:
+`Sintaxe:`
 DROP DATABASE databasename;
-Exemplo:
+`Exemplo:`
 DROP DATABASE agenda;
 
 ## CREATE TABLE
