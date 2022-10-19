@@ -22,7 +22,7 @@ DROP DATABASE agenda;
     FirstName varchar(255),
     Address varchar(255),
     City varchar(255)
-`);
+);
 `Exemplo:` CREATE TABLE contatos (
     PersonID int,
     Nome varchar(100),
